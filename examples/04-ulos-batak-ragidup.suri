@@ -1,0 +1,30 @@
+TENUN "Ulos Batak: Ragidup Geometri" {
+  asal: "Toba, Sumatera Utara"
+  jenis: "Tenun 6-Gun"
+  batas_float: 4
+  epi: 26
+  ppi: 24
+  tex_lungsin: 36
+  tex_pakan: 42
+}
+
+PALET {
+  soga     : "#5C3317" "Hitam Soga"
+  mengkudu : "#8B2626" "Merah Mengkudu"
+  kapas    : "#F2EDE2" "Putih Kapas"
+}
+
+CUCUKAN [1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1, 2, 3, 4, 5, 6]
+
+IKATAN {
+  1: [1, 2, 4]
+  2: [2, 3, 5]
+  3: [3, 4, 6]
+  4: [4, 5, 1]
+  5: [5, 6, 2]
+  6: [6, 1, 3]
+}
+
+INJAKAN [1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1, 2, 3, 4, 5, 6]
+WARNA_LUNGSIN [soga, soga, mengkudu, mengkudu, kapas, kapas, mengkudu, mengkudu, soga, soga, kapas, kapas, mengkudu, mengkudu, soga, soga]
+WARNA_PAKAN   [kapas, soga, mengkudu, mengkudu, kapas, soga, mengkudu, mengkudu, kapas, soga, soga, kapas, mengkudu, mengkudu, soga, kapas]

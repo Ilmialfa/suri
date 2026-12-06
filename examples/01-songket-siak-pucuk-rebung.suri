@@ -1,0 +1,33 @@
+TENUN "Songket Siak: Pucuk Rebung" {
+  asal: "Siak Sri Indrapura, Riau"
+  jenis: "Songket 8-Gun"
+  batas_float: 5
+  epi: 28
+  ppi: 26
+  tex_lungsin: 30
+  tex_pakan: 45
+}
+
+PALET {
+  tarum    : "#1D3557" "Biru Tarum"
+  emas     : "#B8860B" "Benang Emas"
+  mengkudu : "#8B2626" "Merah Mengkudu"
+  kapas    : "#F2EDE2" "Kapas Mentah"
+}
+
+CUCUKAN [1, 2, 3, 4, 5, 6, 7, 8, 8, 7, 6, 5, 4, 3, 2, 1]
+
+IKATAN {
+  1: [1, 2, 5, 7]
+  2: [2, 3, 6, 8]
+  3: [3, 4, 7, 1]
+  4: [4, 5, 8, 2]
+  5: [5, 6, 1, 3]
+  6: [6, 7, 2, 4]
+  7: [7, 8, 3, 5]
+  8: [8, 1, 4, 6]
+}
+
+INJAKAN [1, 2, 3, 4, 5, 6, 7, 8, 8, 7, 6, 5, 4, 3, 2, 1]
+WARNA_LUNGSIN [tarum, tarum, tarum, tarum, tarum, tarum, emas, emas, emas, emas, tarum, tarum, tarum, tarum, tarum, tarum]
+WARNA_PAKAN   [emas, emas, mengkudu, mengkudu, kapas, kapas, emas, emas, emas, emas, kapas, kapas, mengkudu, mengkudu, emas, emas]

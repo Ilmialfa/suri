@@ -1,0 +1,43 @@
+{
+  "name": "suri-weave",
+  "version": "1.0.0",
+  "description": "Kompilator kristalografi pola tenun Songket, Lurik & Ulos dengan faktorisasi matriks dua arah, pemeriksa cacat float fisik, standar .WIF, dan kartu kerja A4.",
+  "type": "module",
+  "license": "MIT",
+  "author": "M. Ilmi Alfaridzi (@Ilmialfa)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ilmialfa/suri.git"
+  },
+  "bin": {
+    "suri": "./bin/suri.mjs"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build:core": "tsc -p tsconfig.cli.json",
+    "build:web": "vite build",
+    "build": "npm run build:core && npm run build:web",
+    "test": "npm run build:core && tsc -p tsconfig.test.json && node --test .test-dist/tests/*.test.js",
+    "typecheck": "tsc --noEmit",
+    "suri": "node ./bin/suri.mjs"
+  },
+  "keywords": [
+    "weaving",
+    "songket",
+    "lurik",
+    "ulos",
+    "wif",
+    "textile",
+    "matrix-factorization",
+    "indonesia",
+    "typescript"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

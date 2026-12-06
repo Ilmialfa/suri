@@ -1,0 +1,29 @@
+TENUN "Lurik Jawa: Kepar 2/2 Soga" {
+  asal: "Pedan, Klaten, Jawa Tengah"
+  jenis: "ATBM 4-Gun Kepar"
+  batas_float: 4
+  epi: 24
+  ppi: 24
+  tex_lungsin: 30
+  tex_pakan: 30
+}
+
+PALET {
+  soga  : "#5C3317" "Cokelat Soga"
+  kapas : "#F2EDE2" "Kapas Mentah"
+  tarum : "#1D3557" "Biru Tarum"
+  emas  : "#B8860B" "Kunyit Tua"
+}
+
+CUCUKAN [1, 2, 3, 4, 1, 2, 3, 4, 1, 2, 3, 4, 1, 2, 3, 4]
+
+IKATAN {
+  1: [1, 2]
+  2: [2, 3]
+  3: [3, 4]
+  4: [4, 1]
+}
+
+INJAKAN [1, 2, 3, 4, 1, 2, 3, 4, 1, 2, 3, 4, 1, 2, 3, 4]
+WARNA_LUNGSIN [soga, soga, soga, soga, kapas, kapas, tarum, tarum, tarum, tarum, kapas, kapas, soga, soga, emas, emas]
+WARNA_PAKAN   [soga, soga, kapas, kapas, soga, soga, tarum, tarum, tarum, tarum, soga, soga, kapas, kapas, emas, emas]

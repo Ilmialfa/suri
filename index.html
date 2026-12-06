@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SURI (.suri) — Meja Kristalografi Tenun Songket, Lurik &amp; ATBM</title>
+  <meta name="description" content="Kompilator pola tenun Nusantara dua arah dengan faktorisasi gun minimum ATBM, analisis cacat float fisik, standar .WIF, dan kartu kerja A4." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="atelier-shell">
+    <header class="atelier-header">
+      <div class="brand-lockup">
+        <h1 class="brand-title">SURI</h1>
+        <p class="brand-desc">Kompilator Pola Tenun &amp; Faktorisasi Gun ATBM</p>
+      </div>
+
+      <div class="header-actions">
+        <select id="preset-select" aria-label="Pilih motif tenun Nusantara"></select>
+        <label class="action-link btn-quiet" for="wif-file-input">
+          Impor .WIF
+          <input type="file" id="wif-file-input" accept=".wif,.txt" hidden />
+        </label>
+        <button id="btn-export-wif" type="button" class="btn-quiet">Unduh .WIF</button>
+        <button id="btn-print-a4" type="button" class="btn-primary">Cetak A4</button>
+      </div>
+    </header>
+
+    <main class="atelier-main">
+      <section class="loom-stage-section" aria-label="Meja Tenun 4 Kuadran">
+        <div class="stage-controls">
+          <div class="control-cluster">
+            <label class="toggle-item">
+              <span>Tampilan:</span>
+              <select id="view-mode-select" aria-label="Mode tampilan kanvas">
+                <option value="yarn">Pigmen Serat Benang</option>
+                <option value="draft">Struktur Biner Hitam-Putih</option>
+              </select>
+            </label>
+            <label class="toggle-item">
+              <span>Ulangi:</span>
+              <select id="repeat-select" aria-label="Pengulangan motif">
+                <option value="1">1&times; Motif</option>
+                <option value="2">2&times; Pengulangan</option>
+              </select>
+            </label>
+            <label class="toggle-check">
+              <input type="checkbox" id="chk-highlight-defects" checked />
+              <span>Sorot Cacat Float</span>
+            </label>
+          </div>
+
+          <div class="control-cluster">
+            <span id="stage-hint" class="stage-hint">Klik kanvas kain untuk melukis motif; gun dihitung otomatis.</span>
+            <button id="btn-apply-fix" type="button" class="btn-fix" hidden>Terapkan Perbaikan Anyaman</button>
+          </div>
+        </div>
+
+        <div id="loom-canvas-host" class="loom-canvas-host"></div>
+
+        <div id="metrics-strip" class="metrics-strip" role="status" aria-live="polite"></div>
+      </section>
+
+      <section class="drawer-section" aria-label="Inspeksi Lanjutan dan Kode Tenun">
+        <nav class="drawer-tabs" role="tablist" aria-label="Panel kriya">
+          <button type="button" class="drawer-tab active" data-tab="fisik" role="tab" aria-selected="true">Analisis Fisik &amp; Gramasi</button>
+          <button type="button" class="drawer-tab" data-tab="kode" role="tab" aria-selected="false">Kode .suri &amp; .WIF</button>
+          <button type="button" class="drawer-tab" data-tab="kartu" role="tab" aria-selected="false">Kartu Kerja A4 &amp; CLI</button>
+        </nav>
+
+        <div id="drawer-panel" class="drawer-panel"></div>
+      </section>
+    </main>
+
+    <footer class="atelier-footer">
+      <span>SURI (.suri) &mdash; Dijalankan luring di peramban &bull; Pewarna Alam &amp; Milimeter Blok</span>
+      <span id="footer-loom-tag" class="mono"></span>
+    </footer>
+  </div>
+
+  <section id="print-only-card" aria-hidden="true"></section>
+
+  <script type="module" src="/src/web/main.ts"></script>
+</body>
+</html>

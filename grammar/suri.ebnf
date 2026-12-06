@@ -1,0 +1,24 @@
+(* Tata Bahasa Formal SURI (.suri) — EBNF ISO/IEC 14977 *)
+
+SuriDocument = HeaderBlock , [ PaletteBlock ] , ThreadingDecl , TieUpBlock , TreadlingDecl , [ WarpColorsDecl ] , [ WeftColorsDecl ] , EOF ;
+
+HeaderBlock  = "TENUN" , String , "{" , { HeaderProp } , "}" ;
+HeaderProp   = ( "asal" | "jenis" | "batas_float" | "epi" | "ppi" | "tex_lungsin" | "tex_pakan" ) , ":" , ( String | Integer ) ;
+
+PaletteBlock = "PALET" , "{" , { ColorEntry } , "}" ;
+ColorEntry   = Ident , ":" , String ;
+
+ThreadingDecl  = "CUCUKAN" , "[" , IntList , "]" ;
+TieUpBlock     = "IKATAN" , "{" , { TieUpRow } , "}" ;
+TieUpRow       = Integer , ":" , "[" , IntList , "]" ;
+TreadlingDecl  = "INJAKAN" , "[" , IntList , "]" ;
+
+WarpColorsDecl = "WARNA_LUNGSIN" , "[" , IdentList , "]" ;
+WeftColorsDecl = "WARNA_PAKAN" , "[" , IdentList , "]" ;
+
+IntList        = Integer , { "," , Integer } ;
+IdentList      = Ident , { "," , Ident } ;
+String         = '"' , { CharacterExceptQuote } , '"' ;
+Ident          = Letter , { Letter | Digit | "_" | "-" } ;
+Integer        = Digit , { Digit } ;
+Comment        = "//" , { AnyChar } , Newline ;
